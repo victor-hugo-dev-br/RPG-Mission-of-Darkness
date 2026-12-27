@@ -1,65 +1,93 @@
-# Mission of Darkness - Desenvolvimento
+Mission of Darkness — Devlog
 
-## Requisitos para lançar primeira verão oficial no GitHub
+«Diário de desenvolvimento do Mission of Darkness. Aqui registro o progresso do projeto, novas funcionalidades, dificuldades encontradas e decisões tomadas durante o desenvolvimento.»
 
-- Requisitos para lançar a primeira versão:
-
-- [x] Sistema de configurações funcionando
-- [x] Todas as 4 classes de personagens
-- [x] Menu principal
-- [x] Definir os atributos dos personagens
-
-Esta disponibilizada a primeira versão no meu repositorio [1.0.1]
-
-- Requisitos para lançar a segunda versão oficial:
-
-#### Melhoria dos atributos:
-  - [ ] Mostrar os atributos atuais
-  - [ ] Permitir escolher um atributo
-  - [ ] Aumentar o atributo escolhido
-
-#### Procurar local seguro:
-  - [ ] Mostrar a vida atual
-  - [ ] Recuperar um pouco de vida
-  - [ ] Impedir que a vida passe do máximo
-
-**Desta vez, não vou disponibilizar o jogo só quando tudo estiver pronto. Vou trabalhando em branches e fazendo commits para que você possa acompanhar a evolução do projeto.**
-
-
-## Dias de desenvolvimento:
-
-### Dia 23/12/26 - Primeiro dia de desenvolvimento
 ---
 
-- objetivo de hoje é fazer o sistema de iniciar o game.
-- Infelizmente não foi possível terminar tudo apenas hoje irei atualizando tudo sobre o desenvolvimento aqui.
+Informações do projeto
 
-### Dia 26/12/26 - dia de desenvolvimento  #02
+- Versão atual: 1.0.1
+- Linguagem: Python
+- Ambiente: Linux
+- Status: Em desenvolvimento
+
 ---
 
-- Cara depois de me depara com vários bugs que levaram horas para resolver pois me forçei a não pegar ajuda de IA finalmente tenho uma interface básica para o meu jogo ela mostra o seguinte:
-  ```
-  Nome: Victor
-  Classe: Cavaleiro
-  Vida: 120/120
-  ```
-  - Porém vou adicionar mais algumas informações e finalmente um passo mais perto de disponibilizar a primeira versão
+Planejamento de versões
 
-  ### Dia 27/12/26 - dia de desenvolvimento  #03
+Versão 1.0.1 — Primeira versão
+
+Status: Disponibilizada no GitHub.
+
+- [x] Sistema de configurações.
+- [x] Implementação das quatro classes de personagens.
+- [x] Menu principal.
+- [x] Definição dos atributos dos personagens.
+
+Versão 1.0.2 — Próxima atualização
+
+Status: Em desenvolvimento.
+
+Melhorias de atributos
+
+- [ ] Mostrar os atributos atuais.
+- [ ] Permitir escolher um atributo.
+- [ ] Aumentar o atributo escolhido.
+
+Procurar local seguro
+
+- [ ] Mostrar a vida atual.
+- [ ] Recuperar uma quantidade de vida.
+- [ ] Impedir que a vida ultrapasse o valor máximo.
+
 ---
 
-- Mano hoje vou terminar as coisas que falta como: Menu principal e Definir atributos básicos de cada personagem, Eu queria ter feito isso ontem porem me deparei com um bug no codigo e fiquei 30 min mais ou menos tentando resolver pois me recuso a usar IA (Inteligencia Artificial).
+Diário de desenvolvimento
 
-- Terminei de adicionar os atributos básicos e ficou assim cada classe você pode encontrar as informações de cada atributo em `personagens.py`localizado na pasta principal do jogo `Mission of Darkness`
+23/12/2026 — Dia 01
 
-- Por enquanto esses são apenas os atributos básicos.
+Objetivo: Desenvolver o sistema de inicialização do jogo.
 
-Resultado final do Menu principal:
-```
+Infelizmente, não foi possível concluir tudo em apenas um dia. Vou continuar atualizando este documento com as novidades e o progresso do desenvolvimento.
+
+---
+
+26/12/2026 — Dia 02
+
+Objetivo: Desenvolver a primeira interface do personagem.
+
+Depois de me deparar com vários bugs que levaram horas para resolver, pois me forcei a não recorrer à ajuda de IA, finalmente consegui desenvolver uma interface básica para o meu jogo.
+
+Resultado:
+
+Nome: Victor
+Classe: Cavaleiro
+Vida: 120/120
+
+Ainda pretendo adicionar algumas informações. Estamos finalmente um passo mais perto de disponibilizar a primeira versão!
+
+---
+
+27/12/2026 — Dia 03
+
+Objetivo: Desenvolver o menu principal e implementar os atributos básicos dos personagens.
+
+Eu queria ter concluído essas tarefas ontem, porém me deparei com um bug no código e fiquei aproximadamente 30 minutos tentando resolvê-lo, pois me recuso a recorrer à IA para solucionar os problemas.
+
+Implementação dos atributos
+
+Consegui terminar a implementação dos atributos básicos de cada classe.
+
+As informações podem ser encontradas no arquivo "personagens.py", localizado na pasta principal do projeto.
+
+Por enquanto, esses são apenas os atributos básicos dos personagens.
+
+Resultado — Menu principal:
+
 Menu principal
 ---------------Victor---------------
 Vida: 105/105
-Sua classe: Assasino
+Sua classe: Assassino
 Seu ouro: 15
 Arma atual: Nenhuma
 
@@ -67,8 +95,47 @@ Arma atual: Nenhuma
 1) Sair para caçar
 2) Procurar local seguro
 3) Melhorias de atributos
-4) Inventario
+4) Inventário
 5) Sair
-```
-- Por fim nosso objetivos foram completamente concluidos, não foi descoberto nenhum bug ate o momento. (desenvolvido em ambiente Linux)
-- Porem ainda não há muito com o que você possa testar pois tenho que adicionar mais conteudo o que demanda muito do meu tempo.
+
+Conclusão
+
+Todos os objetivos planejados foram concluídos! Até o momento, não foram identificados bugs.
+
+O desenvolvimento foi realizado em ambiente Linux.
+
+Entretanto, ainda não há muito conteúdo disponível para testar. Preciso implementar novas funcionalidades e adicionar mais conteúdo ao jogo, o que exigirá bastante tempo de desenvolvimento.
+
+---
+
+Decisões e aprendizados
+
+Esse aqui é um espaço reservado para registrar decisões importantes durante o desenvolvimento.
+
+27/12/2026 — Usando ferramentas para formatar texto
+
+Depois que aprendi a utilizar Markdown e GitHub, sempre fiz questão de criar e escrever meus próprios arquivos .md. Porém, corrigir todos os erros ortográficos e organizar a formatação manualmente acabava tomando bastante tempo.
+Agora encontrei uma maneira de facilitar esse processo: continuo escrevendo meus próprios documentos, mas utilizo a inteligência artificial para corrigir os erros ortográficos e melhorar a formatação.
+Isso está me ajudando bastante, pois consigo manter a autoria dos meus documentos e, ao mesmo tempo, economizar tempo durante o desenvolvimento.
+
+---
+
+Problemas conhecidos
+
+Lista de problemas que ainda precisam ser investigados ou corrigidos.
+
+- Nenhum problema registrado até o momento.
+
+---
+
+Próximos objetivos
+
+- [ ] Implementar o sistema de melhorias de atributos.
+- [ ] Implementar a recuperação de vida.
+- [ ] Desenvolver o inventário.
+- [ ] Adicionar novas atividades.
+- [ ] Expandir o conteúdo jogável.
+
+---
+
+Este documento será atualizado conforme o desenvolvimento do Mission of Darkness.
