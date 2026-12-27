@@ -24,7 +24,7 @@ Status: Disponibilizada no GitHub.
 - [x] Menu principal.
 - [x] Definição dos atributos dos personagens.
 
-Versão 1.0.2 — Próxima atualização
+ — Próxima atualização
 
 Status: Em desenvolvimento.
 
