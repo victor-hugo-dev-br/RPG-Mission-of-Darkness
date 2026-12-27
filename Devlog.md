@@ -6,8 +6,10 @@
 
 - [x] Sistema de configurações funcionando
 - [x] Todas as 4 classes de personagens
-- [ ] Menu principal
-- [ ] Definir os atributos dos personagens 
+- [x] Menu principal
+- [x] Definir os atributos dos personagens
+
+Esta disponibilizada a primeira versão no meu repositorio [1.0.1]
 
 ## Dias de desenvolvimento:
 
@@ -55,5 +57,3 @@ Arma atual: Nenhuma
 ```
 - Por fim nosso objetivos foram completamente concluidos, não foi descoberto nenhum bug ate o momento. (desenvolvido em ambiente Linux)
 - Porem ainda não há muito com o que você possa testar pois tenho que adicionar mais conteudo o que demanda muito do meu tempo.
-
-Esta disponibilizada a primeira versão no meu repositorio [1.0.1]
