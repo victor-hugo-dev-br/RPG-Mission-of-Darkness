@@ -11,6 +11,21 @@
 
 Esta disponibilizada a primeira versão no meu repositorio [1.0.1]
 
+- Requisitos para lançar a segunda versão oficial:
+
+#### Melhoria dos atributos:
+  - [ ] Mostrar os atributos atuais
+  - [ ] Permitir escolher um atributo
+  - [ ] Aumentar o atributo escolhido
+
+#### Procurar local seguro:
+  - [ ] Mostrar a vida atual
+  - [ ] Recuperar um pouco de vida
+  - [ ] Impedir que a vida passe do máximo
+
+**Desta vez, não vou disponibilizar o jogo só quando tudo estiver pronto. Vou trabalhando em branches e fazendo commits para que você possa acompanhar a evolução do projeto.**
+
+
 ## Dias de desenvolvimento:
 
 ### Dia 23/12/26 - Primeiro dia de desenvolvimento
