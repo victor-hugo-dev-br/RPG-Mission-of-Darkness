@@ -106,6 +106,27 @@ O desenvolvimento foi realizado em ambiente Linux.
 
 Entretanto, ainda não há muito conteúdo disponível para testar. Preciso implementar novas funcionalidades e adicionar mais conteúdo ao jogo, o que exigirá bastante tempo de desenvolvimento.
 
+28/12/2026 — Dia 04
+
+Objetivo: Adicionar o menu com um sistema de evoluir atributos.
+
+Eu consigui fazer um sistema que consegue evoluir seus atributos conforme você os sobe
+
+Porem não está completo ainda pois como disse estou tendo que estudar e desenvolver esse projeto ao mesmo tempo
+
+Esse sistema ele usa uma formula matematica simples que eu mesmo pensei:
+`Dano = (Pontos de Dano × 2) ÷ Dificuldade` ou `self.dano = (self.dano_pts * 2) / dificuldade` 
+
+Graças a essa formula eu perdi muito tempo pois precisei ajustar todos os parametros para funcionarem corretamente basicamente refazer o sistema do zero
+
+Conclusão:
+
+Apenas quase nenhum dos objetivos foram concluidos ainda.
+
+O desenvolvimento foi realizado em ambiente Linux.
+
+Entretanto, ainda não há muito conteúdo disponível para testar. Preciso implementar novas funcionalidades e adicionar mais conteúdo ao jogo, o que exigirá bastante tempo de desenvolvimento.
+
 ---
 
 Decisões e aprendizados
