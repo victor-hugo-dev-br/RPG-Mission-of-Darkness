@@ -1,0 +1,148 @@
+Bom hoje começa meu super RPG, meu objetivo é fazer um ultra rpg é superar
+a minha unica falha de rpg do vizualg.
+
+minhas restrições são:
+* esta restritamente proibito o uso de IA a menos que eu fique por 1 hora
+tentando concertar um bug mesmo assim não posso copiar e colar deve aprender
+por que eu errei.
+* Devo anotar tudo nesse mini diario ate eu terminar o projeto.
+* Devo anotar tudo que aprendi durante esse processo aqui ou no meu caderno.
+* Eu devo evitar o maximo possivel fazer um codigo porco tem que ser organizado 
+e bem anotado.
+* Tambem não vou fazer isso tudo de uma vez deixando de fazer as coisas que eu 
+gosto ou fazer miha obrigações quais são: estudar ingles mais alguma materia escolar, 
+fazer o curso do gustavo gustavo guananabara e lavar a louça.
+* Caso algumas das regras acima for quebrada eu devo parar de codar ate resolver
+todas elas e se usar IA para codigo pronto devo queimar este projeto
+e recomeça-lo
+* Posso usar projetos no github para me auxiliar 
+
+Dia 01 - 06/12/26
+
+hoje vou começar a primeira versã do meu projeto, vou começar pensando no nome 
+depois criando as estruturas de pastas e arquivos
+
+o nome que escolhei foi Mission of Darkness sendo a tradução de missão das trevas
+achei bem paia em pt-br ent coloquei em ingles, esse nome foi criado por mim 
+pois como disse e restritamente proibido o uso de IA, ele foi criado pensando 
+na furura historia do game confesso que o nome foi inspirado em missão impossivel. 
+
+bom como o dito agora vou criar algumas estruturas de pasta e definir algumas 
+parte do projeto
+
+dia um terminado versão 0.1.0 adicione as estrutura de pasta e o primero 
+arquivo py
+
+Dia 02 - 07/12/2026
+Hoje as 08:40 começei dar uma progamada assim e fiz a abertura inicial ontem 
+é hoje pretendo fazer a aba de configuações ao começar o game definir dificuldade
+nome do personagem sitema de save bom ela ja esta pronta, porem vou ter que 
+estudar classes para deixar o projeto melhor para não deixar tudo em variaveis 
+soltas pelo programa ta ligado agora são 11:03 e vou tomar um banho depois 
+botar um video pra torar sobre classes vou la fui...
+
+cara são 20:34 eu fiquei o dia todo pesquisando no youtube para aprender o 
+basico de class e finalmente aprendi agora vou dar continuidade ao meu rpg foram
+mais de 3 horas estudanto e 2 programando e clarto não deixei de fazer minhas 
+obrigações.
+
+quais classes meu jogo vai ter mago, cavaleiro, goblin, arqueiro e assasino
+cada um com atributos proporcionais ao seu contexto.
+
+eu pensando em um sistema que é proporcional ao nivel de acordo com a matematica
+tipo mago no nivel possui 80 de hp a cada nivel que ele vai subindo ele ganha 5
+pontos que pode upar em vida, resistencia dano, ataques especiais,habilidade em
+espada, arco adaga e cajados.
+
+cada um que ele melhora tipo vida toda vez que é aumentado um ponto ele ganha 
++ 5 dano + 2 resistencia + 1 ataque especiais + 1 habilidades + 1
+
+as classes eu acho que ser:
+
+mago: 80hp 25 dano + 15 se estiver usando cajado resistencia 0 atque especiais 1
+habilidade com cajado mais 15
+
+cavaleiro: 135hp dano 15 + 8 SE ULTILIZAR UMA ESPADA resistencia 20 
+atque especiais 1 habilidades com espada +  8 ouro inicial 0
+
+goblin: 100hp dano 12 resistencia ouro inicial 250
+
+arqueiro: 95hp dano 15 + 13 SE ULTILIZAR UM arco resistencia 2 
+1 atque especiais 13 habilidades com arco  ouro inicial 0
+
+assasino: 105hp dano 14 + 15 SE ULTILIZAR UMA adaga resistencia 4 
+atque especiais 1 habilidades com adaga + 15 ouro inicial 0
+
+formula de calculo de resistencia dano inimigo x 100 / (resistencia + 100)
+
+Dia 03 - 08/12/2026
+
+hoje vou começar ponhar a mão na massa ja que ontem tive que estudar varias 
+coisas e acabou que não deu mas agora ja sei tudo que precisso fazer e vou 
+colocar a mão na massa. 
+
+bom hoje progamei mais ou menos por uma 3 a 4 horas não esta sendo muito 
+produtivo pois a maior parte do tempo foi aprendendo conceitos basicos, resolvendo
+bug, organizando, arrumando a interface, e anotonando sobre lista e coleções
+para fazer amanha.
+
+Dia 04 - 09/12/2026
+
+Hoje vou começar a fazer o sistema de sair para a acaça junto com alguns inimigos
+como vai funcionar pensei em clocar uma historia por tras de cada caça que voce
+for exemplo:
+
+No meio de sua caça você acaba se deparando com um caminho cheio de patas 
+o que parece ser muito estranho poe essas bandas, junto com isso você estuca um
+barulho vindo atras das arvores:
+
+1) Seguir as pegadas
+2) Buscar por Pessoas 
+3) verificar atras da arvores
+4) Ir embora
+
+seria tipo assim mas com um sistema inteligente que faz com que não repita
+as historias com uma certa freuencias com um exemplo de 10 nocvas pra ai 
+sim uma repitida ta ligado vou comaeçar hoje as 09:04.
+
+sistema terminado as 18:04 sem nenhum bug descuberto ate o momento.
+
+Dia 5 - 10/12/2016
+
+Hoje vou fazer o sorteio os inimigos, junto como os atributos, drops 
+de cada estou começando as 12:45 pois hoje acordei tarde é não deu para 
+eu progamar mais cedo.
+
+to pensando em pelo menos 20 a 25 inimigos diferente na primeira pasrte do game
+
+
+dia 7 - 13/12/2026
+
+hoje é domingo fiquei um dia sem anotar pois ontem so tive tempo de progamar
+1 linha se pa ne isso, mas então hoje domingo adicionei a adaptação conforme
+a dificuldade usando essa formula que eu mesmo inventei:
+
+(((dano base x nivel do jogador) + um numero aleatorio 1, 40) dividido por 3) x Dificuldade 1 a 4
+
+
+isso fara com que os inimigos se tornem Imprevisiveis e se adaptem a 
+dificuldade do jogo bom por hoje foi so
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+Anotações:
+
+como fazer um comando que limpa a tela do terminal?
+começe importando a biblioteca os diitando (Import os) no vscode
+não te muito o que anotar dps e e so escrever essa linha 
+(os.system('cls' if os.name == 'nt' else 'clear')
