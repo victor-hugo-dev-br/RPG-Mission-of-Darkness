@@ -7,6 +7,7 @@ class Personagem:
         self.nome = nome
         self.arma_equipada = "Nenhuma"
         self.dificuldade = dificuldade
+        self.pts_usuario = 0
 
         #Configuraçõe individuais de cada classe
         if classe == 1:

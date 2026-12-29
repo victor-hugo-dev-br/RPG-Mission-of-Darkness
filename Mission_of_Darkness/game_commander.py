@@ -1,13 +1,11 @@
 from Mission_of_Darkness.melhorias import atributos
+from Mission_of_Darkness.ultils_game import Limpa_tela
 def iniciar_jogo(usuario):
-    if usuario.dano < 10:
-        formatacao = 2
-    elif usuario.dano >= 10 and usuario.dano < 100:
-        formatacao = 4
-    else:
-        formatacao = 6
+
+    formatacao = 2
 
     while True:
+        Limpa_tela()
         print (f"---------------{usuario.nome}---------------")
         print (f"Vida: {usuario.vida}/{usuario.vida_max}")
         print (f"Sua classe: {usuario.classe}")
