@@ -90,7 +90,7 @@ As informações podem ser encontradas no arquivo "personagens.py", localizado n
 Por enquanto, esses são apenas os atributos básicos dos personagens.
 
 Resultado — Menu principal:
-
+```
 Menu principal
 ---------------Victor---------------
 Vida: 105/105
@@ -104,6 +104,7 @@ Arma atual: Nenhuma
 3) Melhorias de atributos
 4) Inventário
 5) Sair
+```
 
 Conclusão
 
