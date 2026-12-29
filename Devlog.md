@@ -6,7 +6,7 @@ Mission of Darkness — Devlog
 
 Informações do projeto
 
-- Versão atual: 1.0.1
+- Versão atual: 2.1.0
 - Linguagem: Python
 - Ambiente: Linux
 - Status: Em desenvolvimento
@@ -24,15 +24,22 @@ Status: Disponibilizada no GitHub.
 - [x] Menu principal.
 - [x] Definição dos atributos dos personagens.
 
- — Próxima atualização
+ — Versão 2.1.0 — Segunda versão
 
-Status: Em desenvolvimento.
+Status: Disponibilizada no GitHub em 29/12/26.
 
 Melhorias de atributos
 
-- [ ] Mostrar os atributos atuais.
-- [ ] Permitir escolher um atributo.
-- [ ] Aumentar o atributo escolhido.
+- [x] Mostrar os atributos atuais.
+- [x] Permitir escolher um atributo.
+- [x] Aumentar o atributo escolhido.
+- [x] somente evoluir atribultos somente se tiver pontos
+
+Observações:
+
+Procurar local seguro ficou para a proxima atualização pois a versão atual melhorias de atributos está concluida sem bugs aparente. Então resolvi que vou fazer um merge para atualizar a versão antiga e começar a nova.
+
+— Proxima Atualização
 
 Procurar local seguro
 
@@ -105,6 +112,44 @@ Todos os objetivos planejados foram concluídos! Até o momento, não foram iden
 O desenvolvimento foi realizado em ambiente Linux.
 
 Entretanto, ainda não há muito conteúdo disponível para testar. Preciso implementar novas funcionalidades e adicionar mais conteúdo ao jogo, o que exigirá bastante tempo de desenvolvimento.
+
+28/12/2026 — Dia 04
+
+Objetivo: Adicionar o menu com um sistema de evoluir atributos.
+
+Eu consigui fazer um sistema que consegue evoluir seus atributos conforme você os sobe
+
+Porem não está completo ainda pois como disse estou tendo que estudar e desenvolver esse projeto ao mesmo tempo
+
+Esse sistema ele usa uma formula matematica simples que eu mesmo pensei:
+`Dano = (Pontos de Dano × 2) ÷ Dificuldade` ou `self.dano = (self.dano_pts * 2) / dificuldade` 
+
+Graças a essa formula eu perdi muito tempo pois precisei ajustar todos os parametros para funcionarem corretamente basicamente refazer o sistema do zero
+
+Conclusão:
+
+Apenas quase nenhum dos objetivos foram concluidos ainda.
+
+O desenvolvimento foi realizado em ambiente Linux.
+
+Entretanto, ainda não há muito conteúdo disponível para testar. Preciso implementar novas funcionalidades e adicionar mais conteúdo ao jogo, o que exigirá bastante tempo de desenvolvimento.
+
+29/12/2026 — Dia 05
+
+Objetivo: Terminar e adicionar sistema de segurança basico em melhorar atributos
+
+Terminei entre "aspas" o sistema de melhoria de atributos por que não tem muitos atributos para evoluir pois preciso pensar melhor em meus proximos passos.
+
+tambem adicionei detalhes pequenos como leve ajuste no visual e pequenas formatações de texto 
+
+Conclusão:
+
+Alguns objetivos foram concluidos porem não 100% deles
+ 
+O desenvolvimento foi realizado em ambiente Linux.
+
+Entretanto, ainda não há muito conteúdo disponível para testar. Preciso implementar novas funcionalidades e adicionar mais conteúdo ao jogo, o que exigirá bastante tempo de desenvolvimento.
+
 
 ---
 
