@@ -1,4 +1,5 @@
 from Mission_of_Darkness.melhorias import atributos
+from Mission_of_Darkness.local_seguro import iniciar_local_seguro
 from Mission_of_Darkness.ultils_game import Limpa_tela
 def iniciar_jogo(usuario):
 
@@ -22,6 +23,9 @@ def iniciar_jogo(usuario):
 
         escolha = input('>')
 
-        if escolha == "3":
+        if escolha == "2":
+            iniciar_local_seguro(usuario)
+        elif escolha == "3":
             atributos(usuario)
+        
         
