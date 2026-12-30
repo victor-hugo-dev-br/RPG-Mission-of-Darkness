@@ -43,10 +43,10 @@ Procurar local seguro ficou para a proxima atualização pois a versão atual me
 
 Procurar local seguro
 
-- [ ] Mostrar a vida atual.
-- [ ] Recuperar uma quantidade de vida.
-- [ ] Impedir que a vida ultrapasse o valor máximo.
-
+- [x] Mostrar a vida atual.
+- [x] Recuperar uma quantidade de vida.
+- [x] Impedir que a vida ultrapasse o valor máximo.
+- [x] Chance de dar errado
 ---
 
 Diário de desenvolvimento
@@ -151,6 +151,20 @@ O desenvolvimento foi realizado em ambiente Linux.
 
 Entretanto, ainda não há muito conteúdo disponível para testar. Preciso implementar novas funcionalidades e adicionar mais conteúdo ao jogo, o que exigirá bastante tempo de desenvolvimento.
 
+30/12/2026 — Dia 06
+
+Objetivo: Começar e terminar sistema de recuperar vida (Local seguro)
+
+Cara hoje estou imprecionado pensei que iria demorar horas para terminar esse novo sistema e que teria varios bugs diferentes, mas pela primeira vez funcionou praticamente tudo de primeira.
+
+o que foi adicionado foi o seguinte:
+
+agora o jogador consegue recuperar a vida em 30 pontos 
+
+porem existe uma chance dele encontrar um lobo e perder entre 1 e 35 de vida ou apenas não consegui fazer nada.
+
+
+
 
 ---
 
@@ -170,14 +184,30 @@ Problemas conhecidos
 
 Lista de problemas que ainda precisam ser investigados ou corrigidos.
 
+um bug peculiar acontece quando você recupera a vida que mostra você recuperou -15 de vida ao inves de 15.
+
+trecho do codico:
+
+```
+if usuario.vida + 30 > usuario.vida_max:
+    ajuste_de_vida = usuario.vida - usuario.vida_max
+    usuario.vida = usuario.vida - ajuste_de_vida
+
+    print (f"Você recuperou: {ajuste_de_vida}")
+    print(f"Vida atual: {usuario.vida}")
+    tempo(4)
+```
+
+você pode conferir o codigo completo na pasta `Mission of Darkness` arquivo `local_seguro.py`
+
 - Nenhum problema registrado até o momento.
 
 ---
 
 Próximos objetivos
 
-- [ ] Implementar o sistema de melhorias de atributos.
-- [ ] Implementar a recuperação de vida.
+- [x] Implementar o sistema de melhorias de atributos.
+- [x] Implementar a recuperação de vida.
 - [ ] Desenvolver o inventário.
 - [ ] Adicionar novas atividades.
 - [ ] Expandir o conteúdo jogável.
