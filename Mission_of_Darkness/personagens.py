@@ -31,7 +31,7 @@ class Personagem:
             self.ouro = 15
             self.dano_pts = 23
         self.vida_max = 5 * self.vida_pts
-        self.vida = (5 * self.vida_pts) - 45
+        self.vida = 5 * self.vida_pts
         self.dano = (self.dano_pts * 2) / dificuldade
 
 

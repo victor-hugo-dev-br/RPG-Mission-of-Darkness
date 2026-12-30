@@ -163,6 +163,12 @@ agora o jogador consegue recuperar a vida em 30 pontos
 
 porem existe uma chance dele encontrar um lobo e perder entre 1 e 35 de vida ou apenas não consegui fazer nada.
 
+adicionado versão [3.0.1]
+
+eu tinha me esquecido de retirar o - 45 pontos de vida do codigo: "self.vida = (5 * self.vida_pts) - 45"
+
+que tinha usado para testar se estava funcionando mas ja foi corrigido.
+
 
 
 
