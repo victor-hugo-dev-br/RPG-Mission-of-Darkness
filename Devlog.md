@@ -6,7 +6,7 @@ Mission of Darkness — Devlog
 
 Informações do projeto
 
-- Versão atual: 2.1.0
+- Versão atual: 3.0.0
 - Linguagem: Python
 - Ambiente: Linux
 - Status: Em desenvolvimento
@@ -39,7 +39,9 @@ Observações:
 
 Procurar local seguro ficou para a proxima atualização pois a versão atual melhorias de atributos está concluida sem bugs aparente. Então resolvi que vou fazer um merge para atualizar a versão antiga e começar a nova.
 
-— Proxima Atualização
+— Versão 3.0.0 — Terceira versão
+
+Status: Disponibilizada no GitHub em 30/12/26.
 
 Procurar local seguro
 
