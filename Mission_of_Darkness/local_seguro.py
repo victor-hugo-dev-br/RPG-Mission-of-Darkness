@@ -2,7 +2,7 @@ from Mission_of_Darkness.ultils_game import Limpa_tela, aleatorio, tempo #Import
 
 def iniciar_local_seguro(usuario):
     Limpa_tela()
-    o_que_vai_acontecer = aleatorio(1,5) #Sorteia um numero aleatorio que define o evento
+    o_que_vai_acontecer = aleatorio(1,2) #Sorteia um numero aleatorio que define o evento
     print ("Você saiu para procurar um local seguro")
 
     if o_que_vai_acontecer < 3:
@@ -12,8 +12,8 @@ def iniciar_local_seguro(usuario):
         if escolha == "s":
             print ("Você está dormindo...")
             if usuario.vida + 30 > usuario.vida_max:
-                ajuste_de_vida = usuario.vida - usuario.vida_max
-                usuario.vida = usuario.vida - ajuste_de_vida
+                ajuste_de_vida = usuario.vida_max - usuario.vida
+                usuario.vida += ajuste_de_vida
 
                 print (f"Você recuperou: {ajuste_de_vida}")
                 print(f"Vida atual: {usuario.vida}")

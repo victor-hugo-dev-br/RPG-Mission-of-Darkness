@@ -39,7 +39,9 @@ Observações:
 
 Procurar local seguro ficou para a proxima atualização pois a versão atual melhorias de atributos está concluida sem bugs aparente. Então resolvi que vou fazer um merge para atualizar a versão antiga e começar a nova.
 
-— Proxima Atualização
+— Versão 3.0.1 — Terceira versão
+
+Status: Disponibilizada no GitHub em 30/12/26.
 
 Procurar local seguro
 
@@ -48,6 +50,14 @@ Procurar local seguro
 - [x] Impedir que a vida ultrapasse o valor máximo.
 - [x] Chance de dar errado
 ---
+
+— Proxima atualização:
+
+- [ ] Adicionar inventario
+- [ ] Adicionar alguns itens basicos
+- [ ] Ter um banco de dados que poderá ser expandido no futuro
+---
+
 
 Diário de desenvolvimento
 
@@ -206,6 +216,22 @@ if usuario.vida + 30 > usuario.vida_max:
 
 você pode conferir o codigo completo na pasta `Mission of Darkness` arquivo `local_seguro.py`
 
+## Esse bug foi corrigido na versão [3.0.2]
+
+o que eu fiz foi alterar a ordem na hora de calcular `ajuste_de_escolha` trocando de `ajuste_de_vida = usuario.vida - usuario.vida_max`  para 
+`ajuste_de_vida = usuario.vida_max - usuario.vida` o que fudou que antes como usuario_vida_max erá maior que a vida atual e eu estava colocando ele como negativo acontece que ele continuava negativo e ao inves de adicionar a vida ele retirava.
+
+codigo atual:
+```
+if usuario.vida + 30 > usuario.vida_max:
+    ajuste_de_vida = usuario.vida_max - usuario.vida
+    usuario.vida += ajuste_de_vida
+
+    print (f"Você recuperou: {ajuste_de_vida}")
+    print(f"Vida atual: {usuario.vida}")
+    tempo(4)
+```
+
 - Nenhum problema registrado até o momento.
 
 ---
@@ -221,3 +247,5 @@ Próximos objetivos
 ---
 
 Este documento será atualizado conforme o desenvolvimento do Mission of Darkness.
+
+- Ate o momento estou muito feliz porque não encontrei um problema grande suficiente para que eu precisa-se de ajuda da IA para resolver todo o codigo feito até o momento foi feito totalmemte por mim. OBRIGADO PROFESSOR (Gustavo Guanabara)
