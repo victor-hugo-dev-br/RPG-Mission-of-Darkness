@@ -15,7 +15,7 @@ Informações do projeto
 
 Planejamento de versões
 
-Versão 1.0.1 — Primeira versão
+### Versão 1.0.1 — Primeira versão
 
 Status: Disponibilizada no GitHub.
 
@@ -24,7 +24,7 @@ Status: Disponibilizada no GitHub.
 - [x] Menu principal.
 - [x] Definição dos atributos dos personagens.
 
- — Versão 2.1.0 — Segunda versão
+###  — Versão 2.1.0 — Segunda versão
 
 Status: Disponibilizada no GitHub em 29/12/26.
 
@@ -39,7 +39,7 @@ Observações:
 
 Procurar local seguro ficou para a proxima atualização pois a versão atual melhorias de atributos está concluida sem bugs aparente. Então resolvi que vou fazer um merge para atualizar a versão antiga e começar a nova.
 
-— Versão 3.0.1 — Terceira versão
+### — Versão 3.0.1 — Terceira versão
 
 Status: Disponibilizada no GitHub em 30/12/26.
 
@@ -59,9 +59,9 @@ Procurar local seguro
 ---
 
 
-Diário de desenvolvimento
+## Diário de desenvolvimento
 
-23/12/2026 — Dia 01
+### 23/12/2026 — Dia 01
 
 Objetivo: Desenvolver o sistema de inicialização do jogo.
 
@@ -69,7 +69,7 @@ Infelizmente, não foi possível concluir tudo em apenas um dia. Vou continuar a
 
 ---
 
-26/12/2026 — Dia 02
+### 26/12/2026 — Dia 02
 
 Objetivo: Desenvolver a primeira interface do personagem.
 
@@ -85,7 +85,7 @@ Ainda pretendo adicionar algumas informações. Estamos finalmente um passo mais
 
 ---
 
-27/12/2026 — Dia 03
+### 27/12/2026 — Dia 03
 
 Objetivo: Desenvolver o menu principal e implementar os atributos básicos dos personagens.
 
@@ -124,7 +124,9 @@ O desenvolvimento foi realizado em ambiente Linux.
 
 Entretanto, ainda não há muito conteúdo disponível para testar. Preciso implementar novas funcionalidades e adicionar mais conteúdo ao jogo, o que exigirá bastante tempo de desenvolvimento.
 
-28/12/2026 — Dia 04
+---
+
+### 28/12/2026 — Dia 04
 
 Objetivo: Adicionar o menu com um sistema de evoluir atributos.
 
@@ -145,7 +147,9 @@ O desenvolvimento foi realizado em ambiente Linux.
 
 Entretanto, ainda não há muito conteúdo disponível para testar. Preciso implementar novas funcionalidades e adicionar mais conteúdo ao jogo, o que exigirá bastante tempo de desenvolvimento.
 
-29/12/2026 — Dia 05
+---
+
+### 29/12/2026 — Dia 05
 
 Objetivo: Terminar e adicionar sistema de segurança basico em melhorar atributos
 
@@ -161,7 +165,9 @@ O desenvolvimento foi realizado em ambiente Linux.
 
 Entretanto, ainda não há muito conteúdo disponível para testar. Preciso implementar novas funcionalidades e adicionar mais conteúdo ao jogo, o que exigirá bastante tempo de desenvolvimento.
 
-30/12/2026 — Dia 06
+---
+
+### 30/12/2026 — Dia 06
 
 Objetivo: Começar e terminar sistema de recuperar vida (Local seguro)
 
@@ -184,7 +190,7 @@ que tinha usado para testar se estava funcionando mas ja foi corrigido.
 
 ---
 
-Decisões e aprendizados
+## Decisões e aprendizados
 
 Esse aqui é um espaço reservado para registrar decisões importantes durante o desenvolvimento.
 
@@ -196,7 +202,7 @@ Isso está me ajudando bastante, pois consigo manter a autoria dos meus document
 
 ---
 
-Problemas conhecidos
+## Problemas conhecidos
 
 Lista de problemas que ainda precisam ser investigados ou corrigidos.
 
@@ -236,7 +242,7 @@ if usuario.vida + 30 > usuario.vida_max:
 
 ---
 
-Próximos objetivos
+## Próximos objetivos
 
 - [x] Implementar o sistema de melhorias de atributos.
 - [x] Implementar a recuperação de vida.
@@ -248,4 +254,4 @@ Próximos objetivos
 
 Este documento será atualizado conforme o desenvolvimento do Mission of Darkness.
 
-- Ate o momento estou muito feliz porque não encontrei um problema grande suficiente para que eu precisa-se de ajuda da IA para resolver todo o codigo feito até o momento foi feito totalmemte por mim. OBRIGADO PROFESSOR (Gustavo Guanabara)
+## Ate o momento estou muito feliz porque não encontrei um problema grande suficiente para que eu precisa-se de ajuda da IA para resolver todo o codigo feito até o momento foi feito totalmemte por mim. OBRIGADO PROFESSOR (Gustavo Guanabara)
