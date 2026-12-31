@@ -6,7 +6,7 @@ Mission of Darkness — Devlog
 
 Informações do projeto
 
-- Versão atual: 2.1.0
+- Versão atual: 3.0.1
 - Linguagem: Python
 - Ambiente: Linux
 - Status: Em desenvolvimento
